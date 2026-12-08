@@ -1,10 +1,10 @@
 {
   "id": "morelord-compendium",
   "title": "Graypes Compendium",
-  "version": "1.0.15",
+  "version": "1.1.0",
   "compatibility": {
     "minimum": "13",
-    "verified": "14.368"
+    "verified": "14.371"
   },
   "authors": [
     {

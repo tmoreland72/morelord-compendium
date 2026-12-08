@@ -89,3 +89,12 @@ Per-version release notes live in `release-notes/RELEASE-NOTES-<version>.md` and
 The **Adjust volume of all songs** macro requires a GM. Its `percent` constant defaults to `25`; accepted values are finite numbers from `0` to `100`. It applies Foundry's audio volume curve to every PlaylistSound in every playlist, including stopped tracks. Edit the constant in an imported copy to choose another level. It changes saved track volumes; it does not start or stop playback. Player use or invalid values shows a warning and leaves tracks unchanged.
 
 In verified Dev1, run `playlistVolumeCheck` from `scripts/testing/playlist-volume.mjs` through Core's shared runner. The check scopes the macro to a disposable native playlist and never changes campaign audio.
+
+
+## Content Integrity
+
+As GM, open **Game Settings → Graypes Compendium → Content Integrity → Inspect Personal Content**. This optional inspection requires updated Morelord Core with Integration Health and its shared report UI. The collection itself does not acquire a required Core dependency.
+
+The inspection reads allowed personal compendium packs and reports broken document references, missing local assets, possible duplicate names/types, and incomplete or unverified checks. D&D5e Configure Sources exclusions are respected. Remote assets can remain unverified. No document is changed or deleted.
+
+**Show** defaults to **Needs attention**; **All findings** includes informational results. **Technical details** expands record identifiers. **Open Document** opens an available affected document. **Scan Again** repeats the read-only scan. **Export Report** downloads a local report, which may contain private names and references; nothing is uploaded automatically. **Close** closes the report and cancels an active scan. The inspection adds no campaign-wide persistent log and no public Morelord Tools entry.

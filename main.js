@@ -1,3 +1,4 @@
+import {scanContentIntegrity} from './scripts/integrity-menu.mjs';
 // CONFIG.debug.hooks = !CONFIG.debug.hooks
 // console.warn("Hook debugging set to", CONFIG.debug.hooks)
 console.log("Graypes Compendium | main.js LOADED");
@@ -10,7 +11,7 @@ Hooks.once("init", () => {
   const mod = game.modules.get(MODULE_ID);
   if (!mod) return console.error(`❌ Module not found: ${MODULE_ID}`);
   
-  mod.api = { setAbility };
+  mod.api = { setAbility, integrity: Object.freeze({scan:scanContentIntegrity}) };
   console.log("Graypes Compendium | API registered (init)", mod.api);
 });
 
